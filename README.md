@@ -1,7 +1,7 @@
 # GoBull make.fun entry
 
-[![make.fun stars](https://img.shields.io/github/stars/yuanyantao214-maker/quote-gobull-waitlist-entry?label=make.fun%20stars)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe) [![make.fun forks](https://img.shields.io/github/forks/yuanyantao214-maker/quote-gobull-waitlist-entry?label=make.fun%20forks)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe) [![make.fun license](https://img.shields.io/github/license/yuanyantao214-maker/quote-gobull-waitlist-entry?label=make.fun%20license)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe)
+[![make.fun](https://make.fun/badge/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe.svg)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe)
+[![rank](https://make.fun/badge/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe/yuanyantao214-maker/quote-gobull-waitlist-entry/rank.svg)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe)
+[![reward](https://make.fun/badge/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe/yuanyantao214-maker/quote-gobull-waitlist-entry/reward.svg)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe)
 
-Entry for the [make.fun GoBull quote bounty](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe). `main.ts` copies `POST.json` to the output directory.
-
-Post: https://x.com/YYT525/status/2137569505060827550
+Entry for the [make.fun GoBull quote bounty](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe). `main.ts` copies `POST.json` (the X quote post URL) to the output directory.
